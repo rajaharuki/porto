@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raja Mulia Siregar — Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+
+</head>
+<body>
+
+<div id="rms-portfolio">
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="logo">RMS<span>.dev</span></div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a href="#contact" class="btn btn-primary">Let's Talk</a>
+    </div>
+  </nav>
+
+  <section class="hero" id="about">
+    <div>
+      <div class="badge"><span class="dot"></span> Open to internship &amp; full-time opportunities</div>
+      <h1>Raja Mulia Siregar</h1>
+      <p class="role-line">Electrical Engineering × Network/IT × Web Dev</p>
+      <p class="bio">Electrical Engineering student at Universitas Al‑Azhar Indonesia who bridges hardware and software — from OSPF routing and network security to full‑stack web builds. Currently exploring Waste‑to‑Energy innovation on the side.</p>
+      <div class="cta-row">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="stats-row">
+        <div><div class="stat-num">2+</div><div class="stat-label">Yrs IT/Network exp.</div></div>
+        <div><div class="stat-num" id="project-count-stat">0</div><div class="stat-label">Projects added</div></div>
+        <div><div class="stat-num">EE '25</div><div class="stat-label">UAI, Jakarta</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="ring r1"></div>
+      <div class="ring r2"></div>
+      <div class="ring r3"></div>
+      <!-- EDIT: ganti src di bawah ini dengan file foto kamu (taruh di folder yang sama dengan HTML ini) -->
+      <img class="profile-photo" src="foto.jpg" alt="Foto Raja Mulia Siregar"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="monogram monogram-fallback">RM</div>
+      <div class="float-tag t1">OSPF</div>
+      <div class="float-tag t2">React/Next.js</div>
+      <div class="float-tag t3">Firebase</div>
+      <div class="float-tag t4">Cisco Packet Tracer</div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="skills">
+    <div class="section-head">
+      <p class="eyebrow">What I Work With</p>
+      <h2 class="section-title">Skills &amp; Toolkit</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Networking &amp; Cybersecurity</h3>
+        <div class="chip-row">
+          <span class="chip">OSPF Routing</span><span class="chip">LAN &amp; Fiber Optic</span>
+          <span class="chip">DHCP</span><span class="chip">Cisco Packet Tracer</span>
+          <span class="chip">Network Security</span><span class="chip">Windows Server / Linux</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Electrical Engineering</h3>
+        <div class="chip-row">
+          <span class="chip">Circuit Analysis</span><span class="chip">Power Electronics</span>
+          <span class="chip">Electromagnetics</span><span class="chip">Lab Instrumentation</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Software &amp; Web Development</h3>
+        <div class="chip-row">
+          <span class="chip">React / Next.js</span><span class="chip">HTML &amp; CSS</span>
+          <span class="chip">Firebase</span><span class="chip">Python</span>
+          <span class="chip">Three.js</span><span class="chip">AI Agents</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3>Tools &amp; Platforms</h3>
+        <div class="chip-row">
+          <span class="chip">Git &amp; GitHub</span><span class="chip">Excel / VBA</span>
+          <span class="chip">Figma</span><span class="chip">Vercel</span>
+          <span class="chip">Project Management</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="experience">
+    <div class="section-head">
+      <p class="eyebrow">Where I've Worked</p>
+      <h2 class="section-title">Experience</h2>
+    </div>
+    <div class="exp-list">
+
+      <div class="exp-card">
+        <div class="exp-top">
+          
+          <span class="exp-role">Web Developer</span>
+          <span class="exp-tag">Project · 3 Months</span>
+        </div>
+        <div class="exp-org">LEVIS</div>
+        <div class="exp-period">March 2026 – May 2026</div>
+        <p class="exp-desc">Developed an internal web‑based logistics dashboard to replace raw Excel data, letting management monitor inventory and goods movement in real time. Designed clean, readable report views that improved accessibility for stakeholders.</p>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-top">
+          <span class="exp-role">IT Network</span>
+          <span class="exp-tag">Freelance · 4 Months</span>
+        </div>
+        <div class="exp-org">STARVISION</div>
+        <div class="exp-period">February 2026 – May 2026</div>
+        <p class="exp-desc">Performed network maintenance, installation, and troubleshooting to keep office connectivity stable and reliable. Diagnosed and resolved network issues, minimizing downtime and operational disruption.</p>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-top">
+          <span class="exp-role">Project Management</span>
+          <span class="exp-tag">Project · 1 Month</span>
+        </div>
+        <div class="exp-org">Wisma Korindo</div>
+        <div class="exp-period">May 2025 – June 2025</div>
+        <p class="exp-desc">Managed construction and electrical installation work within a commercial high‑rise building, coordinating timelines, contractors, and on‑site operations.</p>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-top">
+          <span class="exp-role">Network Engineer</span>
+          <span class="exp-tag">Full-time</span>
+        </div>
+        <div class="exp-org">PT. Devia Tentem Sejahtera</div>
+        <div class="exp-period">April 2025 – May 2025</div>
+        <p class="exp-desc">Conducted troubleshooting on PC and internet issues to resolve technical problems efficiently. Managed IT projects — system monitoring, installation, and configuration.</p>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-top">
+          <span class="exp-role">Network &amp; Cybersecurity Intern</span>
+          <span class="exp-tag">Internship · 3 Months</span>
+        </div>
+        <div class="exp-org">Ministry of Communication and Information Technology (Kominfo)</div>
+        <div class="exp-period">August 2024 – November 2024</div>
+        <p class="exp-desc">Assisted in network installation, configuration, and troubleshooting. Conducted real‑time system and network monitoring in the NOC division and learned basic SOC operations. Delivered 99% customer satisfaction through expert IT support.</p>
+      </div>
+
+      <div class="org-row">
+        <div class="org-card">
+          <div><div class="role">Sponsorship &amp; Event Team</div><div class="org">HIMATEK UAI</div></div>
+        </div>
+        <div class="org-card">
+          <div><div class="role">Member</div><div class="org">GDGOC ITS</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="projects">
+    <div class="section-head">
+      <p class="eyebrow">Selected Work</p>
+      <h2 class="section-title">Projects</h2>
+    </div>
+    <div id="projects-container">
+      <!-- populated by script -->
+    </div>
+  </section>
+
+  <section class="section reveal" id="contact">
+    <div class="contact-wrap">
+      <div>
+        <h2>Let's build something together.</h2>
+        <p>Open to internship and full‑time roles in networking, cybersecurity, or web development — feel free to reach out.</p>
+      </div>
+      <div class="contact-items">
+        <div class="contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (+62) 877‑7229‑0728
+        </div>
+        <div class="contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+          rajamuliasrg13@gmail.com
+        </div>
+        <div class="contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn — see CV for link
+        </div>
+        <div class="contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          South Tangerang, Indonesia
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Raja Mulia Siregar.</span>
+    <span>Design reference: Figma · RMS.dev</span>
+  </footer>
+
+</div>
+
+
+</body>
+</html>
